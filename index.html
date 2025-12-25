@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Number Response 1</title>
+</head>
+<body>
+  <h2>Enter a number IF YOU DARE!:</h2>
+  <input type="number" id="numInput">
+  <button onclick="checkNumber()">Submit</button>
+  <p id="output"></p>
+
+  <script>
+    function checkNumber() {
+      let varNum = parseInt(document.getElementById("numInput").value);
+      let message = "";
+
+      if (varNum > 50) {
+        message = "You're older than my grandma!";
+      } else if (varNum < 5) {
+        message = "Aun eres una nenita.";
+      } else {
+        message = "You're stupid!";
+      }
+
+      document.getElementById("output").innerText = message;
+    }
+  </script>
+</body>
+</html>
